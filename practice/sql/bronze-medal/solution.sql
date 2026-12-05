@@ -1,0 +1,4 @@
+select distinct amount from cloud_costs
+where amount is not null
+order by amount desc
+limit 3
