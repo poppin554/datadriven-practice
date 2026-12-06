@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sunlit_grove_9661), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-12-05 |
+| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-05 |
 
 <!-- datadriven:index:end -->
 
