@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sunlit_grove_9661), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-12-06 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-05 |
 
 <!-- datadriven:index:end -->
